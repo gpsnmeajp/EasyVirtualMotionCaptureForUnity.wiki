@@ -70,7 +70,7 @@ VMCでVRMモデルを読み込んでいないとAvailableが0になります。
 現在の状態が表示されます
 
 ### Camera Control
-**VMCControlledCamera**
+**VMCControlledCamera**  
 セットしたカメラはVMCのカメラと同期します。  
 カメラの位置・回転・FOVはVMCから操作する必要があります。  
 ただし相対位置として適用されるため、親コンポーネントを0,0,0に配置する必要があります。  
