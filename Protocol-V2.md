@@ -9,6 +9,9 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 
 現在のプロトコルバージョンはV2.1です。
 
+ExternalReceiverは、不明なアドレス、多すぎる引数は単に無視します。
+少なすぎる引数、型の違う引数は例外を引き起こします。
+
 ## 内容
 ```
 /Address (Type){Value}  
