@@ -1,3 +1,41 @@
+### これって必要なの？
+本スクリプト(EVMC4U)は、sh_akiraさん作のバーチャルモーションキャプチャーとUnityを連動させるためのものです。  
+バーチャルモーションキャプチャー単体でもMR合成、撮影、出力ができますが、より広い自由度が欲しい場合  
+例えば
++ 自分好みのシェーダー使いたい
++ 自分の用意した空間で撮影したい
++ ものを持ちたい
++ モーションを記録して使いたい
++ 自分の作ったゲームの中にアバターを入れてみたい
+といった特殊な用途のために存在します。  
+  
+そのため、バーチャルモーションキャプチャー自体の基本操作について理解していることが前提になります。  
+まずはバーチャルモーションキャプチャーの使い方に習熟してみてください。  
+(とはいえ、MR撮影を行わない場合はそんなに難しいソフトでもありません)  
+  
+### EVMC4Uについてわからないことがあるんだけど
+READMEに記載の作者にご連絡ください。  
+https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity
+  
+### VMCについてわからないことがあるんだけど
+VMCの作者様にご連絡ください。  
+https://sh-akira.github.io/VirtualMotionCapture/
+  
+### VMCの使い方がわからない
+以下を参照
+https://sh-akira.github.io/VirtualMotionCapture/manual/
+
+### トラッカーカメラの使い方がわからない
+カメラをトラッカーの位置で制御するのは便利です。  
+  
+以下を参照  
+https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera
+
+### カメラの位置によってVRMモデルの顔や部品が消える
+以下を行ってください。
++ VRMのSkinnedMeshRendererのupdateWhenOffscreenのチェックを入れる(true)
++ CameraのClipping PlanesのNearを0.01にする
++ カメラの距離を少し離してみる
 
 ### なんかボーンが空中に固定される
 もしかして、Dynamic Boneとか使おうとしていませんか？  
