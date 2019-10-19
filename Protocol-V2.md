@@ -7,7 +7,7 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 + 送信周期は送り手のフレームレート依存
 + 必要・不要にかかわらず送信側は送信し、受信側でフィルタする
 
-現在のプロトコルバージョンはV2です。
+現在のプロトコルバージョンはV2.1です。
 
 ## 内容
 ```
@@ -31,13 +31,25 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 
 ### Root姿勢(Root Transform)
 ```
+v2.0
 /VMC/Ext/Root/Pos (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+
+v2.1
+/VMC/Ext/Root/Pos (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){s.x} (float){s.y} (float){s.z} (float){o.x} (float){o.y} (float){o.z}  
 ```
+p=位置
+q=回転(Quaternion)
+s=MR合成用スケール
+o=MR合成用オフセット
+
 モデルのrootとなるオブジェクトの絶対姿勢  
 nameは"root"固定。(Boneと合わせるため)  
 前半がPosition、後半がQuaternion  
 受信側ではLoal姿勢として扱うことを推奨する  
-
+  
+v2.1より、MR合成用のスケールが追加された。  
+これを使うことでアバターの位置やサイズを現実の身体のサイズに合わせることができる。  
+  
 ### Bone姿勢(Bone Transform)
 ```
 /VMC/Ext/Bone/Pos (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
@@ -59,3 +71,25 @@ BlendShapeProxyの値。送信側のVRMモデルに含まれるものすべて�
 一連の内容が送信された後、Applyが送信される。  
 UniVRMの仕様上、AccumulateValueで蓄えた後、Applyを行うためこのようになっている。  
 これにより、表情やリップシンクなども送信される。  
+
+### Camera位置・FOV(Camrea Transform&FOV)
+```
+/VMC/Ext/Cam (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){fov} 
+```
+VMCの選択中のカメラの絶対位置と回転、FOV  
+前半がPosition、後半がQuaternion  
+VMC側でFOVに合わせて位置が調整されている。  
+  
+### Controller Input
+```
+/VMC/Ext/Con (int){active} (string){name} (int){IsLeft} (int){IsTouch} (int){IsAxis} (float){Axis.x} (float){Axis.y} (float){Axis.z} 
+```
+コントローラのボタン入力に関する情報  
+active=1で押下、0で開放、2でAxis変化  
+
+### keyboard Input
+```
+/VMC/Ext/Key (int){active} (string){name} (int){keycode}
+```
+キーボード入力に関する情報  
+active=1で押下、0で開放  
