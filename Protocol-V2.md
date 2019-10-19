@@ -74,6 +74,7 @@ UniVRMの仕様上、AccumulateValueで蓄えた後、Applyを行うためこの
 
 ### Camera位置・FOV(Camrea Transform&FOV)
 ```
+V2.1
 /VMC/Ext/Cam (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){fov} 
 ```
 VMCの選択中のカメラの絶対位置と回転、FOV  
@@ -82,6 +83,7 @@ VMC側でFOVに合わせて位置が調整されている。
   
 ### Controller Input
 ```
+V2.1
 /VMC/Ext/Con (int){active} (string){name} (int){IsLeft} (int){IsTouch} (int){IsAxis} (float){Axis.x} (float){Axis.y} (float){Axis.z} 
 ```
 コントローラのボタン入力に関する情報  
@@ -89,6 +91,7 @@ active=1で押下、0で開放、2でAxis変化
 
 ### keyboard Input
 ```
+V2.1
 /VMC/Ext/Key (int){active} (string){name} (int){keycode}
 ```
 キーボード入力に関する情報  
