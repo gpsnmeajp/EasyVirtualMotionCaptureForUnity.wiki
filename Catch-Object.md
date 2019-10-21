@@ -1,0 +1,32 @@
+# 物を掴みたい
+サンプルスクリプトがあります。  
+以下の手順で行ってください。
+
+## いつもどおりにEVMC4Uをセットアップしてください
+まず普通に動かないことには動きません
+
+## [サンプルスクリプトをダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/tree/master/EVMC4U_Script/EVMC4U_HandCatch)
+2つともダウンロードし、Unityに入れてください。両方使います。
+
+## ExternalReceiverに追加
+ExternalReceiverに、以下のように追加します。  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/add.png?raw=true"></img>  
+Prefabが云々のエラーが出る場合は、以下のUnpack操作をしてください。  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/unpack.png?raw=true"></img>  
+
+## 動作確認
+正常に動いている場合、両手に白い玉が出ます。  
+シーンにCubeなど動かしたいものを置いてください。    
+Colliderが設定されている物体に接触すると水色になります。  
+  
+コントローラのトリガを引く、あるいはキーボードのZ,Xキーを押すと掴みます。  
+離すと離れます。  
+  
+この際、現状の仕様では親子関係を破壊します。  
+持てる親にのみColliderを設定してください。  
+(あるいはスクリプトを編集しタグ関係などを設定してください)  
+
+
+## 実用
+Show Colliderをオフにすると、玉は見えなくなります。  
+Hold Filterは、手ブレ防止設定です。持っているときと持っていないときで手ブレ補正値を変えることができます。  
