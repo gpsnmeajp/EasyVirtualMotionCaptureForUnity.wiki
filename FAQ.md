@@ -43,7 +43,7 @@ https://www.pixiv.net/fanbox/creator/10267568
 カメラをトラッカーの位置で制御するのは便利です。  
   
 以下を参照  
-https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera
+[トラッカーカメラの使い方](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera)
 
 ## カメラの位置によってVRMモデルの顔や部品が消える
 以下を行ってください。
@@ -79,6 +79,10 @@ uOSC Serverがないためデイジーチェーン状態になっています。
 
 ## Status Messageが「Waiting for [Load VRM]」
 バーチャルモーションキャプチャーでVRMを読み込んでください  
+
+## たくさんあるチェックはなに？
+以下を参照  
+[オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
 
 ## BonePositionFilterEnable, BoneRotationFilterEnableって何？オンにしていい？    
 オンにすると、簡易的にボーンの回転にローパスフィルタを掛けます。  
