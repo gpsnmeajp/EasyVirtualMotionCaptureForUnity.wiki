@@ -34,7 +34,8 @@ https://www.pixiv.net/fanbox/creator/10267568
 2. 読み込みたいVRMファイル入れて、ExternalReceiverSceneを開いて配置する(あるいはExternalReceiverプレハブを配置する)
 3. Scene ViewでExternalReceiverに、読み込んだVRMのGameObjectを「Model」に割り当てる
 4. 再生して実行開始
-5. VirtualMotionCaptureを起動して、OSCモーション送信を有効にする  (v0.36以降のみ存在します)
+5. VirtualMotionCaptureを起動して、OSCモーション送信を有効にする  
+(v0.36以降のみ存在します)  
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC.png?raw=true"></img>
 6. VirtualMotionCaptureでキャリブレーションする。
 
@@ -55,8 +56,9 @@ https://github.com/hecomi/uOSC/releases
 7. ExternalReceiverに、読み込んだVRMのGameObjectを「Model」に割り当てる
 8. uOSC ServerのPortをVirtualMotionCaptureに合わせる(デフォルト: 39539)
 9. 再生して実行開始
-10. VirtualMotionCaptureを起動して、OSCモーション送信を有効にする  (v0.36以降のみ存在します)
-<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC.png?raw=true"></img>
+10. VirtualMotionCaptureを起動して、OSCモーション送信を有効にする  
+(v0.36以降のみ存在します)  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC.png?raw=true"></img>  
 11. VirtualMotionCaptureでキャリブレーションする。
 
 # How to use
@@ -69,8 +71,9 @@ https://github.com/hecomi/uOSC/releases
  (or put "ExternalReceiver" prefab on your scene)
 3. put VRM Model game object on ExternalReceiver's "Model" in Scene View.
 4. Let's Play. 
-5. Start VirtualMotionCapture, And turn on "Enable OSC motion sender"  (required more than v0.36)
-<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC_En.png?raw=true"></img>
+5. Start VirtualMotionCapture, And turn on "Enable OSC motion sender"  
+(required more than v0.36)  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC_En.png?raw=true"></img>  
 6. Calibration on VirtualMotionCapture.
 
 
@@ -87,7 +90,8 @@ https://github.com/hecomi/uOSC/releases
 7. put VRM Model game object on ExternalReceiver's "Model" in Scene View.
 8. Set uOSC Server's "Port" to VirtualMotionCapture's Port. (Default: 39539)
 9. Let's Play. 
-10. Start VirtualMotionCapture, And turn on "Enable OSC motion sender"  (required more than v0.36)
-<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC_En.png?raw=true"></img>
+10. Start VirtualMotionCapture, And turn on "Enable OSC motion sender"  
+(required more than v0.36)  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/OSC_En.png?raw=true"></img>  
 11. Calibration on VirtualMotionCapture.
 
