@@ -1,6 +1,3 @@
-# メニュー
-[←READMEにもどる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
-
 # 一般向け
 ## [これは何ができるもの？](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/What-is-this)
 ## [はじめにお読みください](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/How-to-use)
@@ -21,3 +18,5 @@
 ## [プロトコル](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Protocol-V2)
 ## OSCモーションデータ送信側のソース
 https://github.com/gpsnmeajp/VirtualMotionCapture/blob/v0.22basefix/Assets/ExternalSender/ExternalSender.cs
+
+# [←もどる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
