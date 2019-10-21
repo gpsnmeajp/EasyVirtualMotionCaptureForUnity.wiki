@@ -11,8 +11,8 @@
 ## [ハッシュタグは#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
 
 # 上級者向け
-## [トラッカーカメラの使い方](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera)
 ## [オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
+## [トラッカーカメラの使い方](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera)
 ## [関連スクリプトのサンプル](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/tree/master/EVMC4U_Test)
 
 # 開発者向け
