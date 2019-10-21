@@ -33,6 +33,11 @@ https://sh-akira.github.io/VirtualMotionCapture/
 以下を参照  
 https://sh-akira.github.io/VirtualMotionCapture/manual/
 
+## バーチャルモーションキャプチャーに「OSCでモーション送信を有効にする」が存在しない
+**※古いバージョン(～v0.35)では使えません！！！！**  
+先行リリース版はFanboxで提供されています。  
+https://www.pixiv.net/fanbox/creator/10267568
+
 ### トラッカーカメラの使い方がわからない
 カメラをトラッカーの位置で制御するのは便利です。  
   
