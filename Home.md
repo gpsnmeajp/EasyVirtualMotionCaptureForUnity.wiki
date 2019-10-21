@@ -3,7 +3,7 @@
 
 ## [はじめにお読みください](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/How-to-use)
 ## [説明動画](https://youtu.be/L5dkdnk5c9A)
-<a href="https://youtu.be/L5dkdnk5c9A"><img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/title2.png?raw=true"></img></a>
+<a href="https://youtu.be/L5dkdnk5c9A"><img width="350px" src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/title2.png?raw=true"></img></a>
 ## [最新版のダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/releases)  
 ## [安定版のダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/releases/tag/2.6)  
 ## [オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
