@@ -25,11 +25,11 @@ https://www.amazon.co.jp/dp/4815602557/
 READMEに記載の作者にご連絡ください。  
 https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity
   
-### VMCについてわからないことがあるんだけど
-VMCの作者様にご連絡ください。  
+### バーチャルモーションキャプチャーについてわからないことがあるんだけど
+バーチャルモーションキャプチャーの作者様にご連絡ください。  
 https://sh-akira.github.io/VirtualMotionCapture/
   
-### VMCの使い方がわからない
+### バーチャルモーションキャプチャーの使い方がわからない
 以下を参照  
 https://sh-akira.github.io/VirtualMotionCapture/manual/
 
@@ -63,8 +63,8 @@ VRMの方にApply Root Motionのチェックが入っているかを確認して
 ![Root](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/img5.png?raw=true)
 
 ### Status Messageが「Waiting for VMC...」
-VMCと通信できていないときに発生します。  
-VMCの詳細設定から「OSCでモーション送信を有効にする」を有効にしてください。  
+バーチャルモーションキャプチャーと通信できていないときに発生します。  
+バーチャルモーションキャプチャーの詳細設定から「OSCでモーション送信を有効にする」を有効にしてください。  
 
 ### Status Messageが「Waiting for Master...」
 uOSC Serverがないためデイジーチェーン状態になっています。  
@@ -72,7 +72,7 @@ uOSC Serverがないためデイジーチェーン状態になっています。
 親となるExternalReceiverが受信できているかチェックしてください。  
 
 ### Status Messageが「Waiting for [Load VRM]」
-VMCでVRMを読み込んでください  
+バーチャルモーションキャプチャーでVRMを読み込んでください  
 
 ### BonePositionFilterEnable, BoneRotationFilterEnableって何？オンにしていい？    
 オンにすると、簡易的にボーンの回転にローパスフィルタを掛けます。  
@@ -83,7 +83,7 @@ VMCでVRMを読み込んでください
 
 ### 別のウィンドウを選択するとUnityがフリーズしたようになる
 動作が一時停止し、通信がたまり過ぎると発生します。  
-VMCの「OSCでモーション送信を有効にする」をオフにするか、VMCを終了すると復帰します。  
+バーチャルモーションキャプチャーの「OSCでモーション送信を有効にする」をオフにするか、バーチャルモーションキャプチャーを終了すると復帰します。  
 UnityのPlayer settingから「Run in Background」を有効にすると発生しなくなります。
   
 v2.8からは強制的にRun in Backgroundが有効になり、この現象は発生しません。  
