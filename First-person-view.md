@@ -1,1 +1,18 @@
-VR
+# 簡易的にVRにする方法
+あくまで簡易なのでVR内で手の位置が少しずれます。モーション記録時などにどうぞ。
+
++ まずEVMC4Uを通常通りセットアップします。
++ カメラ制御はオフにし、Root Scale Offset Synchronizeを有効にします。(アバターが現実の身長になります)  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/MRset.png?raw=true"></img>
+
++ カメラの位置を0,0,0にします  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/cam.png?raw=true"></img>
+
++ UnityのVR設定を有効にします。  
+この際、OpenVRのみにします。(Oculus設定を消します)  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/VRset.png?raw=true"></img>
+
++ バーチャルモーションキャプチャーでMR向けキャリブレーションをします
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/MRcalib.png?raw=true"></img>
+
++ 再生を開始し、HMDをかぶってみてください。
