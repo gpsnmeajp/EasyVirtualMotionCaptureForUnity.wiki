@@ -28,6 +28,7 @@ Unity 2018以降の場合、モデルをUnpackしておいてください。
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/setscriptrigit.png?raw=true"></img>	
 ###　Rigidbodyを追加し、Freeze Rotationのチェックをすべて入れる
 これで重力が作用しつつ、無駄に回転しなくなります。  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/rigidbody.png?raw=true"></img>	
 ## モデルのCapsuleの子にする
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/sage1.png?raw=true"></img>	
 ## Main CameraをBodyの子にして、いい感じの場所に調整する
@@ -45,3 +46,7 @@ Unity 2018以降の場合、モデルをUnpackしておいてください。
 ## 最後に、床を張ってください
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/makefloor1.png?raw=true"></img>	
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/makefloor2.png?raw=true"></img>	
+
+# 使い方
+キーボードのWASD、あるいはコントローラのタッチパッドで動きます。  
+前後、左回転右回転です。  
