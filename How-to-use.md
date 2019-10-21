@@ -1,3 +1,7 @@
+# 基本的な使い方
+「動かない」と言う前に、まずこちらの手順で試してみてください。
+それでも思うように動かないときは、[よくある質問](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/FAQ)をご確認ください。
+
 ## ExternalReceiverPackを使う場合(かんたん)
 動画: https://youtu.be/L5dkdnk5c9A
 
