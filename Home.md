@@ -1,12 +1,9 @@
 [←READMEにもどる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
 
-# ハッシュタグ
-ハッシュタグは[#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
+# [ハッシュタグは#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
 
-# 使い方動画
+# [使い方動画](https://youtu.be/L5dkdnk5c9A)
 <a href="https://youtu.be/L5dkdnk5c9A"><img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/title2.png?raw=true"></img></a>
-
-https://youtu.be/L5dkdnk5c9A
 
 # 前提環境
 sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
