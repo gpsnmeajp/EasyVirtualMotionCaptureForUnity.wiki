@@ -1,4 +1,7 @@
 
+# 使い方動画
+https://youtu.be/L5dkdnk5c9A
+
 # 前提環境
 sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
 https://sh-akira.github.io/VirtualMotionCapture/  
