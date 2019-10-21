@@ -9,7 +9,8 @@
 ## [よくある質問](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/FAQ)
 ## [最新版のダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/releases)  
 ## [安定版のダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/releases/tag/2.6)  
-## [ハッシュタグは#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
+## [ハッシュタグ#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
+## [問い合わせ](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
 
 # 上級者向け
 ## [オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
