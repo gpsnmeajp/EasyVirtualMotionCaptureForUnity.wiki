@@ -5,7 +5,7 @@
 + カメラ制御はオフにし、Root Scale Offset Synchronizeを有効にします。(アバターが現実の身長になります)  
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/MRset.png?raw=true"></img>
 
-+ カメラの位置を0,0,0にします  
++ カメラの位置を0,0,0にします。Clipping Planes(Near)も0.01にしておくと良いです。  
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/cam.png?raw=true"></img>
 
 + UnityのVR設定を有効にします。  
