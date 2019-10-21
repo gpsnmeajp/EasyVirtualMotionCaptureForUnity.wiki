@@ -13,6 +13,7 @@
 ## [オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
 ## [トラッカーカメラの使い方](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/TrackerCamera)
 ## [VR(1人称視点)にしてみる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/First-person-view)
+## [物を掴みたい](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Catch-Object)
 ## [関連スクリプトのサンプル](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/tree/master/EVMC4U_Test)
 
 # 開発者向け
