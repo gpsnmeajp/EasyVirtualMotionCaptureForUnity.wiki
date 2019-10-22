@@ -12,8 +12,7 @@
 
 # 上級者向け
 **Unityがある程度扱える人向けです。**  
-自信がない場合は以下の本で勉強するとトラブルが発生しづらくなります。  
-https://www.amazon.co.jp/dp/4815602557/
+自信がない場合は[この本](https://www.amazon.co.jp/dp/4815602557/)で勉強するとトラブルが発生しづらくなります。  
 ## [オプション](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Option)
 ## [VR(1人称視点)にしてみる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/First-person-view)
 ## [物を掴みたい](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Catch-Object)
@@ -23,7 +22,7 @@ https://www.amazon.co.jp/dp/4815602557/
 **C#スクリプトに関する知識がある人向けです**  
 ## [関連スクリプトのサンプル](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/tree/master/EVMC4U_Test)
 ## [プロトコル](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Protocol-V2)
-## OSCモーションデータ送信側のソース
-https://github.com/gpsnmeajp/VirtualMotionCapture/blob/v0.22basefix/Assets/ExternalSender/ExternalSender.cs
+## [OSCモーションデータ送信側のソース](https://github.com/gpsnmeajp/VirtualMotionCapture/blob/v0.22basefix/Assets/ExternalSender/ExternalSender.cs)
+
 
 # [←もどる](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
