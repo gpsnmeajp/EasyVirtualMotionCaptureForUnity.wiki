@@ -28,6 +28,9 @@ READMEに記載の作者にご連絡ください。
 https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity
   
 ## バーチャルモーションキャプチャーについてわからないことがあるんだけど
+これを読んでください。  
+https://sh-akira.github.io/VirtualMotionCapture/manual/%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E5%85%A8%E7%94%BB%E9%9D%A2%E8%A7%A3%E8%AA%AC.html
+
 バーチャルモーションキャプチャーの作者様にご連絡ください。  
 https://sh-akira.github.io/VirtualMotionCapture/
   
