@@ -42,9 +42,11 @@ https://sh-akira.github.io/VirtualMotionCapture/manual/
 致しません。法人向けのサポートを提供している企業を当たってください。
 
 ## バーチャルモーションキャプチャーに「OSCでモーション送信を有効にする」が存在しない
-**※古いバージョン(～v0.35)では使えません！！！！**  
-先行リリース版はFanboxで提供されています。  
-https://www.pixiv.net/fanbox/creator/10267568
+sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
+https://sh-akira.github.io/VirtualMotionCapture/download.html
+
+**※旧バージョン(～v0.35)では使えません！！！！**  
+可能な限り最新の先行リリース版をお使いください。
 
 ## トラッカーカメラの使い方がわからない
 カメラをトラッカーの位置で制御するのは便利です。  
@@ -78,6 +80,12 @@ VRMの方にApply Root Motionのチェックが入っているかを確認して
 ## Status Messageが「Waiting for VMC...」
 バーチャルモーションキャプチャーと通信できていないときに発生します。  
 バーチャルモーションキャプチャーの詳細設定から「OSCでモーション送信を有効にする」を有効にしてください。  
+
+sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
+https://sh-akira.github.io/VirtualMotionCapture/download.html
+
+**※旧バージョン(～v0.35)では使えません！！！！**  
+可能な限り最新の先行リリース版をお使いください。
 
 ## Status Messageが「Waiting for Master...」
 uOSC Serverがないためデイジーチェーン状態になっています。  
