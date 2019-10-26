@@ -38,6 +38,9 @@ https://sh-akira.github.io/VirtualMotionCapture/
 以下を参照  
 https://sh-akira.github.io/VirtualMotionCapture/manual/
 
+## 法人向けサポートしてほしい
+致しません。法人向けのサポートを提供している企業を当たってください。
+
 ## バーチャルモーションキャプチャーに「OSCでモーション送信を有効にする」が存在しない
 **※古いバージョン(～v0.35)では使えません！！！！**  
 先行リリース版はFanboxで提供されています。  
