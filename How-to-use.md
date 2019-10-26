@@ -7,8 +7,7 @@ sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。
 https://sh-akira.github.io/VirtualMotionCapture/download.html
 
 **※旧バージョン(～v0.35)では使えません！！！！**  
-先行リリース版はFanboxで提供されています。  
-https://www.pixiv.net/fanbox/creator/10267568
+可能な限り最新の先行リリース版をお使いください。
 
 動作確認済み環境
 + Windows 10
