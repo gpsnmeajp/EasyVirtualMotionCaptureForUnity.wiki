@@ -4,7 +4,7 @@
 
 # 前提環境
 sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
-https://sh-akira.github.io/VirtualMotionCapture/  
+https://sh-akira.github.io/VirtualMotionCapture/download.html
 
 **※旧バージョン(～v0.35)では使えません！！！！**  
 先行リリース版はFanboxで提供されています。  
