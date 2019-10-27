@@ -121,7 +121,7 @@ V2.2
 /VMC/Ext/Midi/CC/Bit (int){knob} (int){active}
 ```
 MIDI CCデジタル値入力に関する情報  
-デジタル変化時のみ送信される。(アナログ値は0.5を閾値とする)
+デジタル変化時のみ送信される。(アナログ値は0.5を閾値とする)  
 active=1でオン、0でオフ  
 
 ### Device Transform
