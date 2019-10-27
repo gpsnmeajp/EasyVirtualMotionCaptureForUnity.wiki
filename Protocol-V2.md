@@ -60,7 +60,6 @@ v2.1より、MR合成用のスケールが追加された。
 モデルのrootとなるオブジェクトのLocal姿勢  
 nameはUnityEngineのHumanBodyBonesに沿った型名  
 前半がPosition、後半がQuaternion  
-受信側ではLoal回転のみ適用することを推奨する  
   
 ※HumanBodyBonesすべてが送信される。LastBoneも含む。  
 これにより指の動きやEyeボーンなども送信される。  
@@ -99,3 +98,39 @@ V2.1
 ```
 キーボード入力に関する情報  
 active=1で押下、0で開放  
+
+### MIDI Note Input
+```
+V2.2
+/VMC/Ext/Midi/Note (int){active} (int){channel} (int){note} (float){velocity}
+```
+MIDIノート入力に関する情報  
+active=1でオン、0でオフ  
+
+### MIDI CC Value Input
+```
+V2.2
+/VMC/Ext/Midi/CC/Val (int){knob} (float){value}
+```
+MIDI CCアナログ値入力に関する情報  
+数値変化が連続的に送信される。
+
+### MIDI CC Button Input
+```
+V2.2
+/VMC/Ext/Midi/CC/Bit (int){knob} (int){active}
+```
+MIDI CCデジタル値入力に関する情報  
+デジタル変化時のみ送信される。(アナログ値は0.5を閾値とする)
+active=1でオン、0でオフ  
+
+### Device Transform
+```
+V2.2
+/VMC/Ext/Hmd/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+/VMC/Ext/Con/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+/VMC/Ext/Tra/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+```
+HMD, コントローラ, トラッカーの姿勢情報  
+serialはOpenVRのシリアル番号  
+前半がPosition、後半がQuaternion  
