@@ -22,6 +22,7 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 
 **注意！**  
 **VMCとUnityで同じボーン位置のVRMを読み込むようにしてください！**  
+シェーダーはUnity側で変更できますので、VRMを作る段階ではとりあえずUnlitとかで構いません。  
 
 ## ExternalReceiverPackを使う場合(かんたん)
 動画: https://youtu.be/L5dkdnk5c9A
