@@ -19,10 +19,11 @@
 
 これに関しては、VRM規格をメンテナンスしているバーチャルキャスト社・ドワンゴ社の説明がとてもわかり易いです。
 
-VRMコンソーシアム - VRMとは
+VRMコンソーシアム - VRMとは  
 https://vrm-consortium.org/#vrm
 
-【Unite Tokyo 2019】3Dアバターファイルフォーマット「VRM」詳説 #unite #unitetokyo2019 https://www.slideshare.net/UnityTechnologiesJapan002/unite-tokyo-20193dvrm-176308996
+【Unite Tokyo 2019】3Dアバターファイルフォーマット「VRM」詳説 #unite #unitetokyo2019  
+https://www.slideshare.net/UnityTechnologiesJapan002/unite-tokyo-20193dvrm-176308996
 
 ## VRMにできることしかできないの？
 本ツールはVRMに関しては人体ボーン情報とブレンドシェープ**のみ**強く依存しています。
