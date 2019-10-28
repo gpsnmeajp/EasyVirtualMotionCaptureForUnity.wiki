@@ -23,7 +23,7 @@
 ## [おすすめアセット](Assets)
 # 開発者向け
 **C#スクリプトに関する知識がある人向けです**  
-## [関連スクリプトのサンプル](../tree/master/EVMC4U_Test)
+## [関連スクリプトのサンプル](../tree/master/EVMC4U)
 ## [プロトコル](Protocol-V2)
 ## [OSCモーションデータ送信側のソース](https://github.com/gpsnmeajp/VirtualMotionCapture/blob/v0.22basefix/Assets/ExternalSender/ExternalSender.cs)
 
