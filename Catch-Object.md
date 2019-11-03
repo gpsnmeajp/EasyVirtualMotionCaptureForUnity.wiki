@@ -11,7 +11,7 @@
 ## いつもどおりにEVMC4Uをセットアップしてください
 まず普通に動かないことには動きません
 
-## [サンプルスクリプトをダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/tree/master/EVMC4U_Script/EVMC4U_HandCatch)
+## [サンプルスクリプトをダウンロード](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
 2つともダウンロードし、Unityに入れてください。両方使います。  
 EVMC4U_HandCatch.csは設定用、EVMC4U_HandCatch_Helper.csは入れておくだけで効果が出ます。
 
