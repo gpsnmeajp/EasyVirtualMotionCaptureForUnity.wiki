@@ -1,4 +1,11 @@
 # おすすめAsset
+## シネスイッチャー / Cine Switcher
+Unity標準の高機能カメラシステム Cinemachineをリアルタイムに手元で切り替えられるスイッチャースクリプト  
+かっこいいカメラワークをワンオペVTuberでも実現できる。  
+EVMC4Uに公式対応している。  
+https://orange3134.booth.pm/items/1654878
+
+
 ## Cinemachine
 Unity標準の高機能カメラ
 
