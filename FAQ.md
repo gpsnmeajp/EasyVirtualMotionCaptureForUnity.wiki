@@ -65,8 +65,8 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 あるいは盛大にVRM Spring boneとか入れていませんか？  
 抜いたバージョンで試してみてください。  
   
-また、「ニコニ立体ちゃん (VRM)」で動作確認をしていますので、こちらで同じ状態になるか確認してみてください。  
-https://3d.nicovideo.jp/works/td32797
+また、こちらで同じ状態になるか確認してみてください。  
+https://hub.vroid.com/characters/675572020956181239/models/4479743608263344465
 
 ## EasyMotionRecorderを使うと動きが変
 VRMの方にApply Root Motionのチェックが入っているかを確認してください。  
