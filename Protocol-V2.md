@@ -1,5 +1,5 @@
-# プロトコルについて
-EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコルで通信しています。
+# 受信プロトコルについて
+EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコルで受信しています。
 
 + OSC Protocolによる単方向UDP通信
 + ポート番号は既定で39539
@@ -7,7 +7,7 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 + 送信周期は送り手のフレームレート依存
 + 必要・不要にかかわらず送信側は送信し、受信側でフィルタする
 
-現在のプロトコルバージョンはV2.1です。
+現在のプロトコルバージョンはV2.3です。
 
 ExternalReceiverは、不明なアドレス、多すぎる引数は単に無視します。  
 少なすぎる引数、型の違う引数は例外を引き起こします。  
@@ -134,3 +134,59 @@ V2.2
 HMD, コントローラ, トラッカーの姿勢情報  
 serialはOpenVRのシリアル番号  
 前半がPosition、後半がQuaternion  
+
+# 送信プロトコルについて
+VirtualMotionCaptureは以下の以下のプロトコルで受信しています。
+
++ OSC Protocolによる単方向UDP通信
++ ポート番号は既定で39539
+
+### Virtual Device Transform
+```
+V2.3
+/VMC/Ext/Hmd/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+/VMC/Ext/Con/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+/VMC/Ext/Tra/Pos (string){serial} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w}  
+```
+仮想HMD, コントローラ, トラッカーの姿勢情報  
+serialは仮想シリアル番号  
+前半がPosition、後半がQuaternion  
+HMDはトラッカーとして扱われる。  
+
+### Frame Period
+```
+V2.3
+/VMC/Ext/Set/Period (int){Status} (int){Root} (int){Bone} (int){BlendShape} (int){Camera} (int){Devices} 
+```
+バーチャルモーションキャプチャーからのデータ送信間隔を設定する。  
+1/x Frame間隔で送信される。  
+
+### Virtual MIDI CC Value Input
+```
+V2.3
+/VMC/Ext/Midi/CC/Val (int){knob} (float){value}
+```
+仮想MIDI CCアナログ値入力に関する情報  
+
+### Virtual Camrea Transform&FOV
+```
+V2.3
+/VMC/Ext/Cam (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){fov} 
+```
+カメラ位置制御  
+受信時、強制的にフリーカメラになる  
+
+### VRM BlendShapeProxyValue
+```
+V2.3
+/VMC/Ext/Blend/Val (string){name} (float){value}  
+/VMC/Ext/Blend/Apply
+```
+BlendShapeProxyの値
+
+### Virtual Camrea Transform&FOV
+```
+V2.3
+/VMC/Ext/Set/Eye (int){enable} (float){p.x} (float){p.y} (float){p.z}
+```
+アイトラッキング目標座標(ルーム内絶対座標)
