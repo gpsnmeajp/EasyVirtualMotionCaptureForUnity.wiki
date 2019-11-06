@@ -135,11 +135,12 @@ HMD, コントローラ, トラッカーの姿勢情報
 serialはOpenVRのシリアル番号  
 前半がPosition、後半がQuaternion  
 
+
 # 送信プロトコルについて
 VirtualMotionCaptureは以下の以下のプロトコルで受信しています。
 
 + OSC Protocolによる単方向UDP通信
-+ ポート番号は既定で39539
++ ポート番号は既定で39540
 
 ### Virtual Device Transform
 ```
