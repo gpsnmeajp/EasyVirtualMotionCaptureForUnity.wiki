@@ -24,6 +24,10 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 **VMCとUnityで同じボーン位置のVRMを読み込むようにしてください！**  
 シェーダーはUnity側で変更できますので、VRMを作る段階ではとりあえずUnlitとかで構いません。  
 
+EVMC4Uを使用する前に、まずバーチャルモーションキャプチャーを正しく使用できている必要があります。  
+なお、EVMC4Uは、あくまでバーチャルモーションキャプチャーとUnityを繋ぐもので、  
+バーチャルモーションキャプチャー無しででどうこうできるものではありません。
+
 ## ExternalReceiverPackを使う場合(かんたん)
 動画: https://youtu.be/L5dkdnk5c9A
 
