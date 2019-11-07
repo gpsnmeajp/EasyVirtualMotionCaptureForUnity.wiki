@@ -39,6 +39,9 @@ https://sh-akira.github.io/VirtualMotionCapture/
 以下を参照  
 https://sh-akira.github.io/VirtualMotionCapture/manual/
 
+## バーチャルモーションキャプチャーなしで使いたい
+原理的に無理です。(代替となる送信ソフトを作りますか？頑張ってください！)
+
 ## バーチャルモーションキャプチャーに「OSCでモーション送信を有効にする」が存在しない
 sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
 https://sh-akira.github.io/VirtualMotionCapture/download.html
@@ -164,6 +167,10 @@ v2.8からは強制的にRun in Backgroundが有効になり、この現象は�
 
 ## 別途ライセンス契約を結びたい
 拒否します。
+
+## サンプルスクリプトを他に流用したい
+EVMC4U のサンプルスクリプトはVMCにあまり関係ないものもありますが、EVMC4U外で使用するには多少なりとも改造が必要です。  
+ライセンスに従ってご利用いただくことができますが、他の環境で使うために改造されたものに関してのサポートは**一切**お断りします。
 
 ## ○○な使い方していいですか？
 無償、無保証、無サポートで **ライセンスに従って** ご利用いただけます。
