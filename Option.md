@@ -6,6 +6,7 @@
 ## [CommunicationValidator.cs](CommunicationValidator.cs)
 
 # サンプルスクリプト
+UnityPackageには同梱していないため、別途ダウンロードしてください。
 ## [CapsuleRigidbodyMover](CapsuleRigidbodyMover)
 →参考 [Move-space-like-gaming](Move-space-like-gaming)
 ## [CCCameraControl](CCCameraControl)
