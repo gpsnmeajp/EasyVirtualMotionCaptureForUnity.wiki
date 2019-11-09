@@ -11,6 +11,7 @@
 ## [FreezeSwitch](FreezeSwitch)
 ## [HandCatch](HandCatch)
 ## [TeleportKit](TeleportKit)
+## [HiResolutionPhotoCamera](HiResolutionPhotoCamera)
 
 # おまけ
 ## [DisableXRCamera.cs](DisableXRCamera.cs)
