@@ -38,13 +38,13 @@ Rootの位置情報を同期するか(既定でtrue:する)
 複数体同時に動かしたり、ルームスケール位置を反映せず強制的に制御したい場合はfalseにすると便利です。  
 ただし、ルームスケールでの移動ができなくなり、オブジェクトの原点に固定されます。  
   
-## Root Rotation Synchronize**  
+## Root Rotation Synchronize
 Rootの回転情報を同期するか(既定でtrue:する)  
 
 ルームスケールでの回転ができなくなります。  
 カメラに常に向かせたいときなどはオフにしても構いません  
   
-## Root Scale Offset Synchronize**
+## Root Scale Offset Synchronize
 Rootのスケール・オフセット情報を同期するか(既定でfalse:しない)  
 主にMR撮影用の機能です。現実の体の大きさ・位置と厳密に同じになります。  
 VMCをMR撮影モードにする必要があります。
@@ -100,7 +100,7 @@ UnityとVMCで全く同じVRMを読み込んでいるときはオンにすると
 現在の状態が表示されます
 
 # Daisy Chain
-## **Next Receiver**  
+## Next Receiver
 デイジーチェーンとしてデータを流す先を設定します。  
 通常は以下を指定します。
 + InputReceiver
