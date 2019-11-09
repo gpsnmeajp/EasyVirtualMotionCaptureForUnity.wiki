@@ -11,7 +11,7 @@
 ## [CCCameraControl](CCCameraControl)
 ## [FreezeSwitch](FreezeSwitch)
 ## [HandCatch](HandCatch)
-→参考 [Catch Object](Catch Object)
+→参考 [Catch Object](Catch-Object)
 ## [TeleportKit](TeleportKit)
 ## [HiResolutionPhotoCamera](HiResolutionPhotoCamera)
 
