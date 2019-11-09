@@ -113,3 +113,11 @@ UnityとVMCで全く同じVRMを読み込んでいるときはオンにすると
 + CommunicationValidator
 
 対象のGameObjectにはIExternalReceiverが実装されたコンポーネントが必要です。  
+
+# 外部公開されている要素
+上記に加え
+## public void UpdateDaisyChain()
+更新されたデイジーチェーンを内部に再読込する
+
+## public void ApplicationQuit()
+シーンを終了する
