@@ -1,7 +1,7 @@
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/V3.0/sample/1.png?raw=true"></img>
 
 # 概要
-VR移動を行うための移動スクリプトです。  
+VR移動を妨害しないようにしつつ空間移動を行うための移動スクリプトです。  
 KeyInputEventおよびControllerInputEventを、InputReceiverに登録してください。
 
 以下の基本構造を理解してください。
