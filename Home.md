@@ -17,8 +17,11 @@
 # 上級者向け
 **Unityがある程度扱える人向けです。**  
 自信がない場合は[この本](https://www.amazon.co.jp/dp/4815602557/)で勉強するとトラブルが発生しづらくなります。  
-## [設定とサンプルスクリプト](Option)
 ## [おすすめアセット](Assets)
+## [設定とサンプルスクリプト](Option)
+サンプルスクリプトを使うと武器をかっこよく持てたりします。([orange様撮影](https://twitter.com/mikan3134))  
+<img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/orange_pv/WeaponCatch.gif?raw=true"></img>
+
 # 開発者向け
 **C#スクリプトに関する知識がある人向けです**  
 ## [プロトコル](Protocol-V2)
