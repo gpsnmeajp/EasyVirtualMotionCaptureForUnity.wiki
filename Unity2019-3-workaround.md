@@ -1,5 +1,5 @@
 # Unity2019.3(beta)での不具合について
-EVMC4U をUnity2019.3 (Beta)で使用する場合、現在同梱しているUniVRMのバージョンではUnityの仕様変更に対応しておらず、VRMを正常なモデルとしてインポートできません。
+EVMC4U をUnity2019.3 (Beta)で使用する場合、現在同梱しているUniVRMのバージョンではUnityのAsset Pipelineの変更に対応しておらず、VRMを正常なモデルとしてインポートできません。
 
 UniVRMが対応後は、そちらをご利用ください。
 
