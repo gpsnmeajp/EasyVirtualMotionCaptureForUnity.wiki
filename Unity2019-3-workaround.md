@@ -6,13 +6,13 @@ Unity2019.3はまだbeta版であり、今後さらなる変更が予想され�
 
 UniVRMが対応するまでの回避策として、以下の2つの手順が使用できます。
 
-# 1. Asset Pipelineをv1にする方法
+# 1. Asset Pipelineをv1にする方法(推奨)
 - メニューのEdit→Project Settingsを開く
 - Editorタブを開き、Asset PipelineのModeをVersion 1 (deprecated)にする
 - プロジェクトを保存し、Unityを再起動する
 - 通常通りVRMを読み込む
 
-# 2. 古いUnityで変換する方法
+# 2. 古いUnityで変換する方法(代替)
 - Unity2018.4.10f1など、VRMインポートが正常に動くUnityでプロジェクトを作成する。
 - UniVRM(あるいはExternalReceiverPack)を導入し、VRMを展開する。
 - 生成されたVRMモデルデータ一式をUnityPackageとしてExportする。
