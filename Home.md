@@ -3,6 +3,7 @@
 ## [はじめにお読みください](How-to-use)
 ## [説明動画](https://youtu.be/L5dkdnk5c9A)
 <a href="https://youtu.be/L5dkdnk5c9A"><img width="350px" src="../blob/README-image/title2.png?raw=true"></img></a>
+## [Unity2019.3(beta)での不具合について](Unity2019-3-workaround)
 ## [トラッカーカメラの使い方](TrackerCamera)
 ## [よくある質問](FAQ)
 ## [最新版のダウンロード](../releases)  
