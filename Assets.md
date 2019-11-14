@@ -9,6 +9,9 @@ Unity標準の高機能カメラシステム Cinemachineを
 EVMC4Uに公式対応している。  
 https://orange3134.booth.pm/items/1654878
 
+2分で分かる動画
+https://www.youtube.com/watch?v=GURL1CDgAiw
+
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/orange_pv/CineSwitcher.gif?raw=true"></img>
 
 
