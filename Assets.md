@@ -14,6 +14,9 @@ https://www.youtube.com/watch?v=GURL1CDgAiw
 
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/orange_pv/CineSwitcher.gif?raw=true"></img>
 
+## Japanese Apartment
+スタジオに最適な定番のアパート  
+https://assetstore.unity.com/packages/3d/environments/japanese-apartment-126497
 
 ## Cinemachine
 Unity標準の高機能カメラ
