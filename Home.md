@@ -13,7 +13,7 @@
 ## [寄付とクレジットについて](Donation-and-Credits)
 ## [外部: ハッシュタグ#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
 ## [外部: バーチャルモーションキャプチャー自体の使い方はこちら](https://sh-akira.github.io/VirtualMotionCapture/manual/%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E5%85%A8%E7%94%BB%E9%9D%A2%E8%A7%A3%E8%AA%AC.html)
-## [外部: おすすめトラッカー固定方法]](https://www.pixiv.net/fanbox/creator/38073908/post/2)
+## [外部: おすすめトラッカー固定方法](https://www.pixiv.net/fanbox/creator/38073908/post/2)
 
 # 上級者向け
 **Unityがある程度扱える人向けです。**  
