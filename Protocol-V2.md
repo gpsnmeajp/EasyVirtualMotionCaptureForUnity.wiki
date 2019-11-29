@@ -185,7 +185,7 @@ V2.3
 ```
 BlendShapeProxyの値
 
-### Virtual Camrea Transform&FOV
+### Eye Tracking Target Position
 ```
 V2.3
 /VMC/Ext/Set/Eye (int){enable} (float){p.x} (float){p.y} (float){p.z}
