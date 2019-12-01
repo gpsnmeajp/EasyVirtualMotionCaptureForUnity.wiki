@@ -69,6 +69,10 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 また、こちらで同じ状態になるか確認してみてください。  
 https://hub.vroid.com/characters/675572020956181239/models/4479743608263344465
 
+## EasyMotionRecorderを使うとキーフレームだらけになる
+こちらの記事にて、VeryAnimationを使ったフレーム削減について記載されています。  
+https://styly.cc/ja/tips/motioncapture-animation_ytomi/
+
 ## EasyMotionRecorderを使うと動きが変
 VRMの方にApply Root Motionのチェックが入っているかを確認してください。  
 これがオンになっていないと、その場でくるくる回転してしまいます。  
