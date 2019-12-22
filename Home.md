@@ -26,6 +26,6 @@
 # 開発者向け
 **C#スクリプトに関する知識がある人向けです**  
 ## [プロトコル](Protocol-V2)
-## [OSCモーションデータ送信側のソース](https://github.com/gpsnmeajp/VirtualMotionCapture/blob/v0.22basefix/Assets/ExternalSender/ExternalSender.cs)
+## [OSCモーションデータ送信側のソース](https://github.com/sh-akira/VirtualMotionCapture/blob/master/Assets/ExternalSender/ExternalSender.cs)
 
 # [←もどる](../)
