@@ -136,43 +136,41 @@ HMD, コントローラ, トラッカーの姿勢情報
 serialはOpenVRのシリアル番号  
 前半がPosition、後半がQuaternion  
 
-### 受信有効情報(Receive enable)
+### 【低頻度】受信有効情報(Receive enable)
 ```
 v2.4
 /VMC/Ext/Rcv (int){enable:0 or 1} (int){port:0～65535}  
 ```
 VMC側の受信機能が有効なら1,無効なら0
 portは有効ならポート番号、無効なら不定値が入る
+低頻度で送信される。
 
-### 【イベント送信】DirectionalLight位置・色(DirectionalLight transform & color)
+### 【低頻度】DirectionalLight位置・色(DirectionalLight transform & color)
 ```
 V2.4
 /VMC/Ext/Light (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){color.red} (float){color.green} (float){color.blue} (float){color.alpha} 
 ```
 VMCのDirectionalLightの位置・色  
 前半がPosition、後半がQuaternionと色  
-ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
-低頻度で定期的に送信しても良い
+低頻度で送信される。
 
-### 【イベント送信】VRM基本情報(VRM information)
+### 【低頻度】VRM基本情報(VRM information)
 ```
 V2.4
-/VMC/Ext/VRM (string){path} 
+/VMC/Ext/VRM (string){path} (string){title} 
 ```
 VMCが読み込んでいるVRMファイルの基本情報  
-現在はファイルパスのみ  
-ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
-低頻度で定期的に送信しても良い
+現在はファイルパスとタイトルのみ  
+低頻度で送信される。
 
-### 【イベント送信】Option文字列(Option string)
+### 【低頻度】Option文字列(Option string)
 ```
 V2.4
 /VMC/Ext/Opt (string){option} 
 ```
 ユーザースクリプトに渡したいオプション情報  
 ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
-低頻度で定期的に送信しても良い
-
+低頻度で送信される。
 
 # 送信プロトコルについて
 VirtualMotionCaptureは以下の以下のプロトコルで受信しています。
