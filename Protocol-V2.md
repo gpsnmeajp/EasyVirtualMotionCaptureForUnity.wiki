@@ -3,11 +3,12 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 
 + OSC Protocolによる単方向UDP通信
 + ポート番号は既定で39539
-+ 各値は1パケットで完結しており、欠落していても大きな影響が出ない
++ ~~各値は1パケットで完結しており、欠落していても大きな影響が出ない~~
++ 負荷対策のためbundle化しました。それに伴い、パケットロスは影響が大きくなります。
 + 送信周期は送り手のフレームレート依存
 + 必要・不要にかかわらず送信側は送信し、受信側でフィルタする
 
-現在のプロトコルバージョンはV2.3です。
+現在のプロトコルバージョンはV2.4です。
 
 ExternalReceiverは、不明なアドレス、多すぎる引数は単に無視します。  
 少なすぎる引数、型の違う引数は例外を引き起こします。  
@@ -91,7 +92,7 @@ V2.1
 コントローラのボタン入力に関する情報  
 active=1で押下、0で開放、2でAxis変化  
 
-### keyboard Input
+### 【イベント送信】keyboard Input
 ```
 V2.1
 /VMC/Ext/Key (int){active} (string){name} (int){keycode}
@@ -99,7 +100,7 @@ V2.1
 キーボード入力に関する情報  
 active=1で押下、0で開放  
 
-### MIDI Note Input
+### 【イベント送信】MIDI Note Input
 ```
 V2.2
 /VMC/Ext/Midi/Note (int){active} (int){channel} (int){note} (float){velocity}
@@ -107,7 +108,7 @@ V2.2
 MIDIノート入力に関する情報  
 active=1でオン、0でオフ  
 
-### MIDI CC Value Input
+### 【イベント送信】MIDI CC Value Input
 ```
 V2.2
 /VMC/Ext/Midi/CC/Val (int){knob} (float){value}
@@ -115,7 +116,7 @@ V2.2
 MIDI CCアナログ値入力に関する情報  
 数値変化が連続的に送信される。
 
-### MIDI CC Button Input
+### 【イベント送信】MIDI CC Button Input
 ```
 V2.2
 /VMC/Ext/Midi/CC/Bit (int){knob} (int){active}
@@ -134,6 +135,43 @@ V2.2
 HMD, コントローラ, トラッカーの姿勢情報  
 serialはOpenVRのシリアル番号  
 前半がPosition、後半がQuaternion  
+
+### 受信有効情報(Receive enable)
+```
+v2.4
+/VMC/Ext/Rcv (int){enable:0 or 1} (int){port:0～65535}  
+```
+VMC側の受信機能が有効なら1,無効なら0
+portは有効ならポート番号、無効なら不定値が入る
+
+### 【イベント送信】DirectionalLight位置・色(DirectionalLight transform & color)
+```
+V2.4
+/VMC/Ext/Light (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){color.red} (float){color.green} (float){color.blue} (float){color.alpha} 
+```
+VMCのDirectionalLightの位置・色  
+前半がPosition、後半がQuaternionと色  
+ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
+低頻度で定期的に送信しても良い
+
+### 【イベント送信】VRM基本情報(VRM information)
+```
+V2.4
+/VMC/Ext/VRM (string){path} 
+```
+VMCが読み込んでいるVRMファイルの基本情報  
+現在はファイルパスのみ  
+ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
+低頻度で定期的に送信しても良い
+
+### 【イベント送信】Option文字列(Option string)
+```
+V2.4
+/VMC/Ext/Opt (string){option} 
+```
+ユーザースクリプトに渡したいオプション情報  
+ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
+低頻度で定期的に送信しても良い
 
 
 # 送信プロトコルについて
@@ -191,3 +229,19 @@ V2.3
 /VMC/Ext/Set/Eye (int){enable} (float){p.x} (float){p.y} (float){p.z}
 ```
 アイトラッキング目標座標(ルーム内絶対座標)
+
+### 【イベント送信】情報送信要求(Request Information)
+```
+V2.4
+/VMC/Ext/Set/Req 
+```
+VMCに低頻度送信情報の即時送信を要求する。  
+応答内容は未定
+
+### 【イベント送信】Response文字列(Response string)
+```
+V2.4
+/VMC/Ext/Set/Res (string){Response} 
+```
+VMCの設定画面に表示するレスポンス情報  
+ユーザースクリプトのタイミングで送信する  
