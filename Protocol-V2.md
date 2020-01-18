@@ -13,6 +13,10 @@ EasyVirtualMotionCaptureForUnityのExternalReceiverは以下のプロトコル�
 ExternalReceiverは、不明なアドレス、多すぎる引数は単に無視します。  
 少なすぎる引数、型の違う引数は例外を引き起こします。  
 
+データのチェックには以下が便利です。  
+https://github.com/kasperkamperman/OSCDataMonitor  
+https://www.kasperkamperman.com/blog/processing-code/osc-datamonitor/  
+
 ## 内容
 ```
 /Address (Type){Value}  
