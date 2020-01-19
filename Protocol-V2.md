@@ -176,6 +176,27 @@ V2.4
 ユーザーが操作したとき、および送信要求を受け取ったときに送信する  
 低頻度で送信される。
 
+### 【低頻度】背景色(background color)
+```
+V2.4
+/VMC/Ext/Setting/Color (float){r} (float){g} (float){b} (float){a} 
+```
+背景色情報  
+低頻度で送信される。  
+
+
+### 【低頻度】ウィンドウ属性情報(Window attribute)
+```
+V2.4
+/VMC/Ext/Setting/Win (int){IsTopMost} (int){IsTransparent} (int){WindowClickThrough} (int){HideBorder} 
+```
+ウィンドウ属性情報。1=true,0=false  
+低頻度で送信される。  
+
+
+
+
+
 # 送信プロトコルについて
 VirtualMotionCaptureは以下の以下のプロトコルで受信しています。
 
