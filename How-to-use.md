@@ -28,6 +28,8 @@ EVMC4Uを使用する前に、まずバーチャルモーションキャプチ�
 なお、EVMC4Uは、あくまでバーチャルモーションキャプチャーとUnityを繋ぐもので、  
 バーチャルモーションキャプチャー無しででどうこうできるものではありません。
 
+## ご注意ください: [Unity2019.3での不具合について](Unity2019-3-workaround)
+
 ## ExternalReceiverPackを使う場合(かんたん)
 動画: https://youtu.be/L5dkdnk5c9A
 
