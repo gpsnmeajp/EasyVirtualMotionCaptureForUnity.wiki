@@ -4,6 +4,9 @@
 ## [DeviceReceiver.cs](DeviceReceiver.cs)
 ## [CameraReceiver.cs](CameraReceiver.cs)
 ## [CommunicationValidator.cs](CommunicationValidator.cs)
+## IExternalReceiver
+通信デイジーチェーンのインターフェース  
+これを実装すると、ExternalReceiver他からOSCデータを受け取ることができるようになります。  
 
 # サンプルスクリプト
 UnityPackageには同梱していないため、別途ダウンロードしてください。
