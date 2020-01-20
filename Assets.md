@@ -1,10 +1,10 @@
 # おすすめAsset
 ## EasyMotionRecorder
-アバターのアニメーションを作るならこれ
+アバターのアニメーションを作るならこれ  
 https://github.com/duo-inc/EasyMotionRecorder
 
 ## VRec
-空間まるごと録画したいならこれ
+空間まるごと録画したいならこれ  
 https://github.com/yutoYokoyama/VRec
 
 ## シネスイッチャー / Cine Switcher
