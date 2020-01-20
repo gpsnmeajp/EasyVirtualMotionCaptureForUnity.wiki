@@ -1,4 +1,12 @@
 # おすすめAsset
+## EasyMotionRecorder
+アバターのアニメーションを作るならこれ
+https://github.com/duo-inc/EasyMotionRecorder
+
+## VRec
+空間まるごと録画したいならこれ
+https://github.com/yutoYokoyama/VRec
+
 ## シネスイッチャー / Cine Switcher
 「『ワンオペVTuberでもかっこいいカメラワークで撮影したい』そう思ったこと、一度はありますよね？」  
   
