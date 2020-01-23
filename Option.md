@@ -10,7 +10,7 @@
   
 多くの場合、デイジーチェーンはExternalReceiverManagerが管理しています。  
 GameObjectから検索する都合上、Startのタイミングで登録されていなかったものは配信対象になりません。  
-あとから登録した場合は、UpdateDaisyChainをコールして配信対象を更新してください。  
+あとから登録した場合は、配信元のUpdateDaisyChainをコールして配信対象を更新してください。  
   
 詳しくはCameraReceiver.csあたりの実装を見てください。
 
