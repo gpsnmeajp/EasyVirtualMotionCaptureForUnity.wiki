@@ -9,7 +9,11 @@
 これを実装すると、ExternalReceiver他からOSCデータを受け取ることができるようになります。  
 
 # サンプルスクリプト
-UnityPackageには同梱していないため、別途ダウンロードしてください。
+UnityPackageには同梱していないため、別途ダウンロードしてください。  
+https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity  
+ページ上部のDownload zipボタンをクリック。  
+<img width="300px" src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/download.png?raw=true"></img>  
+
 ## [CapsuleRigidbodyMover](CapsuleRigidbodyMover)
 →参考 [Move-space-like-gaming](Move-space-like-gaming)
 ## [CCCameraControl](CCCameraControl)
