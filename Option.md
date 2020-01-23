@@ -22,6 +22,7 @@ https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity
 →参考 [Catch Object](Catch-Object)
 ## [TeleportKit](TeleportKit)
 ## [HiResolutionPhotoCamera](HiResolutionPhotoCamera)
+## [ObjectSwitch](ObjectSwitch)
 
 # おまけ
 ## [DisableXRCamera.cs](DisableXRCamera.cs)
