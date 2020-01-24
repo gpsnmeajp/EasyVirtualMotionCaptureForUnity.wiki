@@ -8,7 +8,7 @@
 ## [トラッカーカメラの使い方](TrackerCamera)
 ## [よくある質問](FAQ)
 ## [最新版のダウンロード](../releases)  
-## [安定版のダウンロード](../releases/tag/2.6)  
+//## [安定版のダウンロード](../releases/tag/2.6)  
 ## [問い合わせ](..//)
 ## [なぜVRMを使うの？](Why-use-VRM%3F)
 ## [寄付とクレジットについて](Donation-and-Credits)
