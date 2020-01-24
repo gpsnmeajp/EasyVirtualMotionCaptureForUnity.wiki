@@ -18,6 +18,7 @@ GameObjectから検索する都合上、Startのタイミングで登録され�
 UnityPackageには同梱していないため、別途ダウンロードしてください。  
 https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity  
 ページ上部のDownload zipボタンをクリック。  
+SampleScriptsフォルダ内の使いたいファイルをUnityに読み込ませてください  
 <img width="300px" src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/download.png?raw=true"></img>  
 
 ## [CapsuleRigidbodyMover](CapsuleRigidbodyMover)
