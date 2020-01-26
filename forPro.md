@@ -2,13 +2,7 @@
 
 # 一般向け
 ## [これは何ができるもの？](What-is-this)
-## [はじめにお読みください](How-to-use)
-## [説明動画](https://youtu.be/L5dkdnk5c9A)
-<a href="https://youtu.be/L5dkdnk5c9A"><img width="350px" src="../blob/README-image/title2.png?raw=true"></img></a>
 ## [トラッカーカメラの使い方](TrackerCamera)
-## [よくある質問](FAQ)
-## [最新版のダウンロード](../releases)  
-## [問い合わせ](..//)
 ## [なぜVRMを使うの？](Why-use-VRM%3F)
 ## [寄付とクレジットについて](Donation-and-Credits)
 ## [外部: ハッシュタグ#EVMC4U](https://twitter.com/search?q=%23EVMC4U%20)
