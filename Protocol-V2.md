@@ -25,10 +25,15 @@ https://www.kasperkamperman.com/blog/processing-code/osc-datamonitor/
 
 ### 利用可否(Available)
 ```
-/VMC/Ext/OK (int){0 or 1}  
+/VMC/Ext/OK (int){loaded}  
+V2.5  
+/VMC/Ext/OK (int){loaded} (int){calibrated} (int){calibration ready} (int){calibration mode}  
 ```
-モデル読み込み前は0、読み込み後は1  
-後述のボーン情報等が送信されているか否かを示す
+loaded: モデル読み込み前は0、読み込み後は1  
+　後述のボーン情報等が送信されているか否かを示す  
+calibrated: キャリブレーション前(Tポーズ)は0、キャリブレーション後は1  
+calibration ready: 通常時は0、キャリブレーション準備中は1  
+calibration mode: 通常モードは0、MR通常モードは1、MR床補正モードは2  
 
 ### 送信側相対時刻(Time)
 ```
@@ -275,3 +280,14 @@ V2.4
 ```
 VMCの設定画面に表示するレスポンス情報  
 ユーザースクリプトのタイミングで送信する  
+
+### 【イベント送信】キャリブレーション準備要求(calibration ready request)
+```
+V2.5
+/VMC/Ext/Set/Calib/Ready  
+/VMC/Ext/Set/Calib/Exec (int){mode}   
+```
+Ready: キャリブレーション準備を要求  
+Exec: 指定のモードでキャリブレーションを実行(0=通常,1=MR通常,2=MR床補正)  
+  
+ReadyとExecの間には十分な時間を開けてください。  
