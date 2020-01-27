@@ -292,3 +292,10 @@ Ready: キャリブレーション準備を要求
 Exec: 指定のモードでキャリブレーションを実行(0=通常,1=MR通常,2=MR床補正)  
   
 ReadyとExecの間には十分な時間を開けてください。  
+
+### 【イベント送信】設定ファイル読み込み要求(Request load setting file)
+```
+V2.5
+/VMC/Ext/Set/Setting (string){Path} 
+```
+VMCに指定した設定ファイルを読み込ませる  
