@@ -282,7 +282,7 @@ V2.4
 VMCの設定画面に表示するレスポンス情報  
 ユーザースクリプトのタイミングで送信する  
 
-### 【イベント送信】キャリブレーション準備要求(calibration ready request)
+### 【イベント送信】キャリブレーション(準備)要求(calibration/calibration ready request)
 ```
 V2.5
 /VMC/Ext/Set/Calib/Ready  
