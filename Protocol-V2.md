@@ -28,12 +28,11 @@ https://www.kasperkamperman.com/blog/processing-code/osc-datamonitor/
 /VMC/Ext/OK (int){loaded}  
   
 V2.5  
-/VMC/Ext/OK (int){loaded} (int){calibrated} (int){calibration ready} (int){calibration mode}  
+/VMC/Ext/OK (int){loaded} (int){calibration state} (int){calibration mode}  
 ```
 loaded: モデル読み込み前は0、読み込み後は1  
 　後述のボーン情報等が送信されているか否かを示す  
-calibrated: キャリブレーション前(Tポーズ)は0、キャリブレーション後は1  
-calibration ready: 通常時は0、キャリブレーション準備中は1  
+calibration state: Uncalibrated = 0, WaitingForCalibrating = 1, Calibrating = 2, Calibrated = 3  
 calibration mode: 通常モードは0、MR通常モードは1、MR床補正モードは2  
 
 ### 送信側相対時刻(Time)
