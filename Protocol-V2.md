@@ -26,6 +26,7 @@ https://www.kasperkamperman.com/blog/processing-code/osc-datamonitor/
 ### 利用可否(Available)
 ```
 /VMC/Ext/OK (int){loaded}  
+  
 V2.5  
 /VMC/Ext/OK (int){loaded} (int){calibrated} (int){calibration ready} (int){calibration mode}  
 ```
