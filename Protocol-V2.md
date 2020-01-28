@@ -205,10 +205,10 @@ V2.4
 ウィンドウ属性情報。1=true,0=false  
 低頻度で送信される。  
 
-### 【低頻度】設定ファイルパス(Loaded config path)
+### 【低頻度】設定ファイルパス(Loaded setting path)
 ```
 V2.5
-/VMC/Ext/Config (string){path} 
+/VMC/Ext/Setting (string){path} 
 ```
 現在読み込まれている設定ファイルのパス    
 低頻度で送信される。
