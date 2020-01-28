@@ -208,7 +208,7 @@ V2.4
 ### 【低頻度】設定ファイルパス(Loaded setting path)
 ```
 V2.5
-/VMC/Ext/Setting (string){path} 
+/VMC/Ext/Config (string){path} 
 ```
 現在読み込まれている設定ファイルのパス    
 低頻度で送信される。
@@ -303,6 +303,6 @@ ReadyとExecの間には十分な時間を開けてください。
 ### 【イベント送信】設定ファイル読み込み要求(Request load setting file)
 ```
 V2.5
-/VMC/Ext/Set/Setting (string){Path} 
+/VMC/Ext/Set/Config (string){Path} 
 ```
 VMCに指定した設定ファイルを読み込ませる  
