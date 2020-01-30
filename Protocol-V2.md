@@ -253,7 +253,7 @@ V2.3
 ### Virtual Camrea Transform&FOV
 ```
 V2.3
-/VMC/Ext/Cam (string){name} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){fov} 
+/VMC/Ext/Cam (string){Camera} (float){p.x} (float){p.y} (float){p.z} (float){q.x} (float){q.y} (float){q.z} (float){q.w} (float){fov} 
 ```
 カメラ位置制御  
 受信時、強制的にフリーカメラになる  
