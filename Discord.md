@@ -1,2 +1,2 @@
-#Discordはこちら
-#https://discord.gg/nGapSR7
+# Discordはこちら
+# https://discord.gg/nGapSR7
