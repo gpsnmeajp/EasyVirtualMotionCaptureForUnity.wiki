@@ -31,11 +31,13 @@ EVMC4Uを使用する前に、まずバーチャルモーションキャプチ�
 ## ご注意ください: [Unity2019.3での不具合について](Unity2019-3-workaround)
 
 ## ExternalReceiverPackを使う場合(かんたん)
-動画: https://youtu.be/L5dkdnk5c9A
+動画: https://www.youtube.com/watch?v=DunqgLrUfpI
 
 0. Unityを準備する
 1. ExternalReceiverPackをダウンロードして新しい3Dプロジェクトに入れる  
-[最新版](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/releases)  
+### [boothでダウンロード(安定版)](https://booth.pm/ja/items/1801535)  
+### [GitHubでダウンロード(最新版)](../releases)  
+
 2. 読み込みたいVRMファイル入れて、ExternalReceiverSceneを開いて配置する(あるいはExternalReceiverプレハブを配置する)
 3. Scene ViewでExternalReceiverに、読み込んだVRMのGameObjectを「Model」に割り当てる
 4. 再生して実行開始
