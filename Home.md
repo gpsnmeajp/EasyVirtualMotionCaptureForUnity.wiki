@@ -9,7 +9,7 @@
 <a href="https://www.youtube.com/watch?v=DunqgLrUfpI"><img width="350px" src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/how2EVMC4U.jpg?raw=true"></img></a>
 
 ## [よくある質問](FAQ)
-## [問い合わせ](..//)
+## [問い合わせ](Discord)
 
 ## [上級者向け情報・サンプルの使い方](forPro)
 # [←もどる](../)
