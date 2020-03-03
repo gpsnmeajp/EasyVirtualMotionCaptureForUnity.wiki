@@ -31,7 +31,7 @@ EVMC4Uを使用する前に、まずバーチャルモーションキャプチ�
 ## ご注意ください: [Unity2019.3での不具合について](Unity2019-3-workaround)
 
 ## ExternalReceiverPackを使う場合(かんたん)
-動画: https://www.youtube.com/watch?v=DunqgLrUfpI
+動画: <a href="https://youtu.be/L5dkdnk5c9A">EVMC4U の使い方(旧説明ビデオ)</a>
 
 0. Unityを準備する
 1. ExternalReceiverPackをダウンロードして新しい3Dプロジェクトに入れる  
