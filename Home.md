@@ -4,9 +4,9 @@
 ### [boothでダウンロード(安定版)](https://booth.pm/ja/items/1801535)  
 ### [GitHubでダウンロード(最新版)](../releases)  
 ## [動画でわかるEVMC4U](説明動画)
-<a href="https://www.youtube.com/watch?v=DunqgLrUfpI">【EVMC4Uチュートリアル】EVMC4UでUnityに飛び込め！ </a>
+<a href="https://youtu.be/L5dkdnk5c9A">EVMC4U の使い方(旧説明ビデオ)</a>
 
-<a href="https://www.youtube.com/watch?v=DunqgLrUfpI"><img width="350px" src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/how2EVMC4U.jpg?raw=true"></img></a>
+<a href="https://youtu.be/L5dkdnk5c9A"><img width="350px" src="../blob/README-image/title2.png?raw=true"></img></a>
 
 ## [よくある質問](FAQ)
 ## [問い合わせ](Discord)
