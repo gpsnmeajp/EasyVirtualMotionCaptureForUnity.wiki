@@ -19,6 +19,6 @@
 
 # 開発者向け
 **C#スクリプトに関する知識がある人向けです**  
-## [プロトコル](Protocol-V2)
+## [プロトコル](https://sh-akira.github.io/VirtualMotionCaptureProtocol/)
 ## [OSCモーションデータ送信側のソース](https://github.com/sh-akira/VirtualMotionCapture/blob/master/Assets/ExternalSender/ExternalSender.cs)
 
