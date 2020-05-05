@@ -30,6 +30,7 @@ SampleScriptsフォルダ内の使いたいファイルをUnityに読み込ま�
 ## [TeleportKit](TeleportKit)
 ## [HiResolutionPhotoCamera](HiResolutionPhotoCamera)
 ## [ObjectSwitch](ObjectSwitch)
+## [DeviceAttacher](DeviceAttacher)
 
 # おまけ
 ## [DisableXRCamera.cs](DisableXRCamera.cs)
