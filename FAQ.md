@@ -40,7 +40,9 @@ https://sh-akira.github.io/VirtualMotionCapture/
 https://sh-akira.github.io/VirtualMotionCapture/manual/
 
 ## バーチャルモーションキャプチャーなしで使いたい
-原理的に無理です。(代替となる送信ソフトを作りますか？頑張ってください！)
+VMCProtocolのPerformer仕様に沿って実装してください。  
+あるいは、Performer対応ツールを使用してください。  
+https://sh-akira.github.io/VirtualMotionCaptureProtocol/
 
 ## バーチャルモーションキャプチャーに「OSCでモーション送信を有効にする」が存在しない
 sh_akiraさんのVirtualMotionCapture(v0.36～)が必要です。  
@@ -123,6 +125,12 @@ v2.8からは強制的にRun in Backgroundが有効になり、この現象は�
 
 ## 重いとフィルタの掛かり方が変わる
 簡易フィルタのため、受信頻度によってフィルタの掛かり方が変わります。これは仕様です。
+
+## 同じ文字列だけど大小が違う表情設定が区別されずに片方しか動かない(AngryとANGRYとangryの表情が区別されない)
+仕様です。UniVRM 0.54以前および、VMCProtocolでは、表情のケース差分は区別しません。
+
+## VRM基本表情と同名の独自の表情が区別されずに片方しか動かない(UとU、ANGRYとANGRY)
+仕様です。UniVRM 0.54以前(文字列指定)および、VMCProtocolでは、表情のケース差分は区別しません。
 
 # その他
 
