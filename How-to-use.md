@@ -11,11 +11,13 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 
 動作確認済み環境
 + Windows 10
-+ UniVRM-0.53.0_6b07
++ UniVRM-0.57.1_60a9
 + uOSC v0.0.2
-+ Unity 2018.1.6f1 (5.6.3p1以上)
++ Unity 2018.4.23f1以上 
 + Steam VR
 + HTC Vive
+
+※Unity 5.6.3p1～2017はサポート対象外になりました
 
 なお、[EasyMotionRecorder](https://github.com/duo-inc/EasyMotionRecorder)を使うことで、モーションの記録も可能になります。  
 注意点があります。下の**よくある質問**をご確認ください。  
@@ -26,9 +28,10 @@ https://sh-akira.github.io/VirtualMotionCapture/download.html
 
 EVMC4Uを使用する前に、まずバーチャルモーションキャプチャーを正しく使用できている必要があります。  
 なお、EVMC4Uは、あくまでバーチャルモーションキャプチャーとUnityを繋ぐもので、  
-バーチャルモーションキャプチャー無しででどうこうできるものではありません。
+バーチャルモーションキャプチャー無しででどうこうできるものではありません。  
+(他のソフトも対応しておりますが、まずばバーチャルモーションキャプチャーで動作確認をお願いします。)  
 
-## ご注意ください: [Unity2019.3での不具合について](Unity2019-3-workaround)
+~~ご注意ください: [Unity2019.3での不具合について(~v3.6)](Unity2019-3-workaround)~~  
 
 ## ExternalReceiverPackを使う場合(かんたん)
 動画: <a href="https://youtu.be/L5dkdnk5c9A">EVMC4U の使い方(旧説明ビデオ)</a>
@@ -49,7 +52,7 @@ EVMC4Uを使用する前に、まずバーチャルモーションキャプチ�
 [バーチャルモーションキャプチャー自体の使い方はこちら](https://sh-akira.github.io/VirtualMotionCapture/manual/%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3%E3%83%BC%E5%85%A8%E7%94%BB%E9%9D%A2%E8%A7%A3%E8%AA%AC.html)
 
 UnityPackage内には以下を同梱しています。
-+ [UniVRM-0.53.0_6b07(MIT Licence)](https://github.com/vrm-c/UniVRM/blob/master/LICENSE.txt)
++ [UniVRM-0.57.1_60a9(MIT Licence)](https://github.com/vrm-c/UniVRM/blob/master/LICENSE.txt)
 + [uOSC v0.0.2(MIT Licence)](https://github.com/hecomi/uOSC/blob/master/README.md)
 
 ## 一から準備する場合
