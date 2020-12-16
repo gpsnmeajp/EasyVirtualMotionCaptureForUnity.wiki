@@ -1,6 +1,8 @@
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/V3.0/sample/4.png?raw=true"></img>  
 
 # 概要
+※モデルの自動ロードは非対応です。手動で配置して使うかcsを書き換えて使ってください。
+
 物をもつ機能を追加します。  
 ExternalReceiverにコンポーネントとして追加してください。  
 ExternalReceiverの子にInputReceiverがあることが前提です。(通常はそうなっているはずです。)  
