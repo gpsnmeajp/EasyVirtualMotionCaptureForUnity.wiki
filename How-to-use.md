@@ -1,3 +1,29 @@
+# おしらせ
+このページの内容は古くなっています。  
+[使い方については動画をご覧ください。](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/%E8%AA%AC%E6%98%8E%E5%8B%95%E7%94%BB)
+
+
+***
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+
 # 基本的な使い方
 「動かない」と言う前に、まずこちらの手順で試してみてください。  
 それでも思うように動かないときは、[よくある質問](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/FAQ)をご確認ください。
