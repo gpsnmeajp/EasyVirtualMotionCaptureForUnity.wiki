@@ -1,4 +1,4 @@
-# (公式ページはこちら / Offical Page)[https://gpsnmeajp.github.io/EasyVirtualMotionCaptureForUnity-documents/]
+# [公式ページはこちら / Offical Page](https://gpsnmeajp.github.io/EasyVirtualMotionCaptureForUnity-documents/)
 
 ## [動画でわかるEVMC4U](説明動画)
 ## ~~[Unity2019.3での不具合について(～v3.6)](Unity2019-3-workaround)~~
