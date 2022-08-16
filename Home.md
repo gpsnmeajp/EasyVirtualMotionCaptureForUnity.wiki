@@ -1,8 +1,5 @@
-## UniVRMは同梱のものをお使いください。
+# (公式ページはこちら / Offical Page)[https://gpsnmeajp.github.io/EasyVirtualMotionCaptureForUnity-documents/]
 
-## [はじめての方へ(セットアップガイド)](How-to-use)
-### [boothでダウンロード(安定版)](https://booth.pm/ja/items/1801535)  
-### [GitHubでダウンロード(最新版)](../releases)  
 ## [動画でわかるEVMC4U](説明動画)
 ## ~~[Unity2019.3での不具合について(～v3.6)](Unity2019-3-workaround)~~
 
