@@ -21,7 +21,7 @@
 **Unityがある程度扱える人向けです。**  
 自信がない場合は[この本](https://www.amazon.co.jp/dp/4815602557/)で勉強するとトラブルが発生しづらくなります。  
 #### [おすすめアセット](/gpsnmeajp/EasyVirtualMotionCaptureForUnity/wiki/Assets)
-サンプルスクリプトを使うと武器をかっこよく持てたりします。([orange様撮影](https://twitter.com/mikan3134))  
+サンプルスクリプトを使うと武器をかっこよく持てたりします。([orange様撮影](https://twitter.com/orange_3134))  
 <img src="https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity/blob/README-image/orange_pv/WeaponCatch.gif?raw=true"></img>
 
 ##### EVMC4U基本コンポーネント
